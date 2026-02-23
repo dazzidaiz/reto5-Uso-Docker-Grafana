@@ -1,0 +1,3 @@
+# HELP flake_rate Flakiness rate
+# TYPE flake_rate gauge
+flake_rate 0.08
